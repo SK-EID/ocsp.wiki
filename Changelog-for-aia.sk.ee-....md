@@ -12,7 +12,7 @@ OCSP response and also CA certificate profiles are available at https://sk.ee/en
 |Version	|Published	|Changelog|
 |:--------------|:--------------|:-----|
 |  | 14.11.2018   | Updated OCSP response profiles for ESTEID-SK 2011, ESTEID-SK 2015, EID-SK 2011, EID-SK 2016, NQ-SK 2016|
-| 2.6.3  | 09.11.2018   | Logging improvements (OO-105)<br /> Support for RFC6960 OO-107, OO-108)|
+| 2.6.3  | 09.11.2018   | Logging improvements (OO-105)<br /> Support for RFC6960 (OO-107, OO-108)|
 |       2.6.2      | 24.10.2018	| Added support nonce extension for ESTEID2018 and EE-GOVCA2018 (OO-104)| 
 |             | 25.09.2018	| Added support for EE-GOVCA2018| 
 |  2.6.1             | 11.10.2018	|Support for UseArchiveCutoff and Extended Revoked Definition for ESTEID2018 <br /> Memory usage improvements (OO-82, OO-13, OO-65) <br /> Support for RFC6960 (OO-61, OO-77, OO-51, OO-28)<br />  Signing algorithm selection from request  (OO-60, OO-52)<br /> Bug fixes (OO-45, OO-8)|
