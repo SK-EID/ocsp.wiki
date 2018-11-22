@@ -2,15 +2,18 @@ Below you can find descriptions of all the changes and additions that have been 
 
 * Test-service: http://aia.demo.sk.ee/...  Please check the exact URL from certificate 
 * Production service: http://aia.sk.ee/... Please check the exact URL from certificate
-Always use the URL corresponding to CA.
+
+Always use the URL corresponding to CA. Each CA has different URL.
+
+OCSP response and also CA certificate profiles are available at https://sk.ee/en/repository/profiles/
 
 * In brackets are the references to the SK internal task identifiers related to the change
 
 |Version	|Published	|Changelog|
 |:--------------|:--------------|:-----|
-| 2.6.3  | 14.11.2018   | Memory usage improvements (OO-82, OO-13, OO-65) <br /> Logging improvements (OO-105)<br /> Support for RFC6960 (OO-61, OO-77, OO-51, OO-28, OO-104, OO-107, OO-108)<br /> Support for ESTEID2018 (OO-97)<br /> Signing algorithm selection from request  (OO-60, OO-52)<br /> Bug fixes (OO-45, OO-8)|
-|               | 14.04.2016	|The only supported HTTP protocol versions are 1.0 and 1.1|
-| 2.5.1         | 29.02.2016	|SHA-256 hash algorithm is always used when signing OCSP responses. (OO-73)<br />Fixed an error that, in certain circumstances, caused OCSP request failures when using HTTP GET method. (OO-11)|
-| 2.5           | 16.02.2016    |SHA-256 hash algorithm is used when signing SK OCSP RESPONDER 2011 responses. (OO-52)<br />The OCSP service’s certificate is now included in the OCSP responses. |
-| 2.5           | 18.12.2015    |Improved the service’s ability to restore database connection automatically in case of network errors. (OO-20)<br />Fixed an error that caused the service to respond with a revoked certificate’s expiration time instead of the actual revocation time, after the certificate that was revoked had later expired. (OO-46)<br />Changed the operating system. (OO-49)|
-| 2.4            | 22.10.2015    |Fixed an error that occurred in case of revoked KLASS3-SK 2010 certificates and caused the service to return OCSP responses where revocationTime value did not contain correct time zone information. |
+|  | 14.11.2018   | Updated OCSP response profiles for ESTEID-SK 2011, ESTEID-SK 2015, EID-SK 2011, EID-SK 2016, NQ-SK 2016|
+| 2.6.3  | 09.11.2018   | Logging improvements (OO-105)<br /> Support for RFC6960 OO-107, OO-108)|
+|       2.6.2      | 24.10.2018	| Added support nonce extension for ESTEID2018 and EE-GOVCA2018 (OO-104)| 
+|             | 25.09.2018	| Added support for EE-GOVCA2018| 
+|  2.6.1             | 11.10.2018	|Support for UseArchiveCutoff and Extended Revoked Definition for ESTEID2018 <br /> Memory usage improvements (OO-82, OO-13, OO-65) <br /> Support for RFC6960 (OO-61, OO-77, OO-51, OO-28)<br />  Signing algorithm selection from request  (OO-60, OO-52)<br /> Bug fixes (OO-45, OO-8)|
+|      2.5.3         | 28.06.2018	|Added support for ESTEID2018 (OO-97)| 
