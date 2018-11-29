@@ -10,6 +10,8 @@ The tables below should give an overview of different CA and OCSP responder comb
 
 **These are the possible combinations of CA and OCSP responder certificates for files signed using ID-card, Mobile-ID, Smart-ID and SK's Validity Confirmation Service (available at http://ocsp.sk.ee).**
 
+PS. Use scroll to see full table
+
 <p>
   <br/>
 </p>
