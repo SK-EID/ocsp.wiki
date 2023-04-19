@@ -10,7 +10,7 @@ To help integration, SK offers OCSP service in demo environment.
 
 | AIA URL | CA Certificate Info (CN) | OCSP Signing Certificate | Notes
 | ----------- | ----------- | ----------- | ----------- |
-| http://aia.demo.sk.ee/ee-govca2018 | TEST of EE-GovCA2018 | TEST of EE-GovCA2018 AIA OCSP RESPONDER <YYYYMM> (*) | Status of certificates issued under test root EE-GovCA2018 |
+| http://aia.demo.sk.ee/ee-govca2018 | TEST of EE-GovCA2018 | TEST of EE-GovCA2018 AIA OCSP RESPONDER <YYYYMM> [*] | Status of certificates issued under test root EE-GovCA2018 |
 | [http://aia.demo.sk.ee/esteid2018](http://aia.demo.sk.ee/) | TEST of ESTEID2018 | TEST of ESTEID-SK 2018 AIA OCSP RESPONDER <YYYYMM> | Status of certificates issued under test ESTEID-SK 2018 (test ID-cards) |
 | [http://aia.demo.sk.ee/eid2016](http://aia.demo.sk.ee/) | TEST of EID-SK 2016 | TEST of EID-SK 2016 AIA OCSP RESPONDER <YYYYMM> | Status of certificates issued under test EID-SK 2016 (demo Mobile-ID and demo Smart-ID)|
 | [http://aia.demo.sk.ee/nq2016](http://aia.demo.sk.ee/) | TEST of NQ-SK 2016 | TEST of NQ-SK 2016 AIA OCSP RESPONDER <YYYYMM> | Status of certificates issued under test EID-SK 2016 (demo non-qualified Smart-ID accounts)| 
@@ -21,5 +21,5 @@ To help integration, SK offers OCSP service in demo environment.
 
 <br class="Apple-interchange-newline" style="caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">
 
-(*) AIA/OCSP signing certificate is rotated every month, so the CN field will change monthly.
+[*] AIA/OCSP signing certificate is rotated every month, so the CN field will change monthly.
 
