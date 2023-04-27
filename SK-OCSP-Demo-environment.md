@@ -21,3 +21,26 @@ To help integration, SK offers OCSP service in demo environment.
 
 [*] AIA/OCSP signing certificate is rotated every month, so the CN field will change monthly.
 
+## Example requests against SK OCSP service
+
+### Files used in the example requests
+[TEST_of_ESTEID-SK_2015.pem.crt](https://www.sk.ee/upload/files/TEST_of_ESTEID-SK_2015.pem.crt)
+
+[TEST_of_SK_OCSP_RESPONDER_2011.pem.cer](https://www.sk.ee/upload/files/TEST_of_SK_OCSP_RESPONDER_2011.pem.cer)
+
+OCSP example request with saving of the response ("-respout ocsp_response.dat" switch):
+```
+openssl ocsp -issuer TEST_of_ESTEID-SK_2015.pem.crt -serial 1 -url http://demo.sk.ee/ocsp -VAfile TEST_of_SK_OCSP_RESPONDER_2011.pem.cer -respout ocsp_response.dat
+```
+
+Serial number field needs a value, or instead of serial ("serial -1" switch), a certificate can be given as input ("-cert file.pem"):
+```
+ESTEID-SK_2015.pem.crt -cert TEST_of_ESTEID-SK_2015.pem.crt -url http://demo.sk.ee/ocsp -VAfile TEST_of_SK_OCSP_RESPONDER_2011.pem.cer -respout ocsp_response.dat
+```
+
+A command to parse the content of a binary response:
+```
+openssl ocsp -text -respin ocsp_response.dat
+```
+
+There is also a mock service available at [http://demo.sk.ee/ocsp_good](http://demo.sk.ee/ocsp_good) which always returns the "good" response.
