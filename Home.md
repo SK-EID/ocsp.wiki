@@ -22,3 +22,15 @@ Information regarding the possibilities for access, prices, etc., of the validit
 
 1. [Changelog for ocsp.sk.ee](https://github.com/SK-EID/ocsp/wiki/Changelog-for-ocsp.sk.ee)
 2. [Changelog for aia.sk.ee/...](https://github.com/SK-EID/ocsp/wiki/Changelog-for-aia.sk.ee-...)
+
+## OCSP Response Mapping
+
+| No. | Use Case | OCSP Status Value | OCSP Response Extension 
+| ----------- | ----------- | ----------- | ----------- | 
+| 1. | Certificate is active | GOOD | |
+| 2. | Certificate is active but expired | GOOD | |
+| 3. | Certificate is revoked | REVOKED | |
+| 4. | Certificate is temporarily revoked (suspended) | REVOKED | The revocation reason must be: certificateHold |
+| 5. | Certificate is not issued by the CA (unknown issuer) | REVOKED with reason: CertificateHold or UNKNOWN |  |
+| 6. | Certificate is not issued by the CA (known issuer) <br><br>Certificate is unknown to the CA, although it may have been issued by a CA that is known to OCSP | REVOKED with reason: CertificateHold <br><br> or UNKNOWN  |  |
+
