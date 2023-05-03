@@ -11,6 +11,7 @@ OCSP response and also CA certificate profiles are available at https://sk.ee/en
 
 |Version	|Published	|Changelog|
 |:--------------|:--------------|:-----|
+|  | 15.02.2023 | Added support for nonce extension for ESTEID2015 |
 |  | 17.10.2019   | Added support for nonce extension for EID-SK 2016 and NQ-SK 2016|
 |  | 14.11.2018   | Updated OCSP response profiles for ESTEID-SK 2011, ESTEID-SK 2015, EID-SK 2011, EID-SK 2016, NQ-SK 2016, added support for UseArchiveCutoff and Extended Revoked Definition extensions|
 | 2.6.3  | 09.11.2018   | Logging improvements (OO-105)<br /> Support for RFC6960 (OO-107, OO-108)|
