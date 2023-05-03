@@ -28,7 +28,7 @@ Information regarding the possibilities for access, prices, etc., of the validit
 | No. | Use Case | ocsp.sk.ee Status Value  | aia.sk.ee Status Value |
 | ----------- | ----------- | ----------- | ----------- | 
 | 1. | Certificate is active |GOOD |GOOD |
-| 2. | Certificate is active but expired |GOOD |GOOD |
+| 2. | Certificate is active but expired |REVOKED |GOOD |
 | 3. | Certificate is revoked |REVOKED | REVOKED | 
 | 4. | Certificate is temporarily revoked (suspended) |REVOKED |REVOKED <br><br> revocation reason: certificateHold |
 | 5. | Certificate is not issued by the CA (unknown issuer) |REVOKED with reason: CertificateHold or UNKNOWN  |  
