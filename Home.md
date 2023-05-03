@@ -31,6 +31,6 @@ Information regarding the possibilities for access, prices, etc., of the validit
 | 2. | Certificate is active but expired |REVOKED |GOOD |
 | 3. | Certificate is revoked |REVOKED | REVOKED | 
 | 4. | Certificate is temporarily revoked (suspended) |REVOKED |REVOKED <br><br> revocation reason: certificateHold |
-| 5. | Certificate is not issued by the CA (unknown issuer) |REVOKED with reason: CertificateHold or UNKNOWN  |  
-| 6. | Certificate is not issued by the CA (known issuer) <br><br>Certificate is unknown to the CA, although it may have been issued by a CA that is known to OCSP | REVOKED with reason: CertificateHold <br><br> or UNKNOWN  |  |
+| 5. | Certificate is not issued by the CA (unknown issuer) |UNKNOWN|REVOKED <br><br> revocation reason: certificateHold   |  
+| 6. | Certificate is not issued by the CA (known issuer) <br><br>Certificate is unknown to the CA, although it may have been issued by a CA that is known to OCSP | UNKNOWN  | REVOKED <br><br> revocation reason: certificateHold |
 
