@@ -44,3 +44,6 @@ openssl ocsp -text -respin ocsp_response.dat
 ```
 
 There is also a mock service available at [http://demo.sk.ee/ocsp_good](http://demo.sk.ee/ocsp_good) which always returns the "good" response.
+
+### Custom Certificate Upload
+For testing certificate status changes, there is a special interface that enables uploading custom certificates with an option to set the status. The upload page is available at [ https://demo.sk.ee/upload_cert/]( https://demo.sk.ee/upload_cert/).
