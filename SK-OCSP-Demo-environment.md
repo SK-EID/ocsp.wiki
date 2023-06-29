@@ -1,12 +1,24 @@
-# About demo 
-To help integration, SK offers OCSP service in demo environment. 
+# About demo OCSP service
+
+To help integration, SK offers OCSP service in demo environment. Similar to production, SK Demo OCSP offers two main endpoints, commercial OCSP (demo.sk.ee/ocsp) and free access Demo OCSP service (aia.demo.sk.ee)
 
 ## Endpoints and certificates
 
+### Demo OCSP service endpoints and corresponding signing certificates
+
 | OCSP URL | CA Certificate Info (CN) | OCSP Signing Certificate | Notes
 | ----------- | ----------- | ----------- | ----------- |
-| http://demo.sk.ee/ocsp | TEST of ESTEID2018<br><br>TEST of ESTEID-SK 2015<br><br>TEST of EID-SK 2016<br><br>TEST of NQ-SK 2016<br><br>TEST of KLASS3-SK 2016 | TEST of SK OCSP RESPONDER 2020  | Since 5 April 2023 OCSP requests for Test of ESTEID2018 certificates are signed with TEST of ESTEID-SK 2018 AIA OCSP RESPONDER <YYYYMM> |
+| http://demo.sk.ee/ocsp | TEST of ESTEID2018 | TEST of ESTEID-SK 2018 AIA OCSP RESPONDER <YYYYMM>  | OCSP signing certificate changed since **05.04.2023** |
+| http://demo.sk.ee/ocsp | TEST of ESTEID-SK 2015 | TEST of SK OCSP RESPONDER 2020 | OCSP signing certificate change planned on **08.08.2023**
+| http://demo.sk.ee/ocsp | TEST of EID-SK 2016 | TEST of SK OCSP RESPONDER 2020 | OCSP signing certificate change planned on **08.08.2023**
+| http://demo.sk.ee/ocsp | TEST of NQ-SK 2016 | TEST of SK OCSP RESPONDER 2020 | OCSP signing certificate change planned on **08.08.2023**
+| http://demo.sk.ee/ocsp | TEST of KLASS3-SK 2016 | TEST of SK OCSP RESPONDER 2020 | OCSP signing certificate change planned on **03.07.2023**
 
+### Custom Certificate Upload
+PS! For testing certificate status changes using demo.sk.ee/ocsp, there is a special interface that enables uploading certificates with an option to set the status. The upload page is available at [ https://demo.sk.ee/upload_cert/]( https://demo.sk.ee/upload_cert/).
+<br><br>
+<br><br>
+### Demo AIA OCSP service endpoints and corresponding signing certificates
 
 | AIA URL | CA Certificate Info (CN) | OCSP Signing Certificate | Notes
 | ----------- | ----------- | ----------- | ----------- |
@@ -19,6 +31,8 @@ To help integration, SK offers OCSP service in demo environment.
 
 
 [*] AIA/OCSP signing certificate is rotated every month, so the CN field will change monthly.
+
+
 
 ## Example requests against SK OCSP service
 
@@ -43,6 +57,3 @@ openssl ocsp -text -respin ocsp_response.dat
 ```
 
 There is also a mock service available at [http://demo.sk.ee/ocsp_good](http://demo.sk.ee/ocsp_good) which always returns the "good" response.
-
-### Custom Certificate Upload
-For testing certificate status changes, there is a special interface that enables uploading custom certificates with an option to set the status. The upload page is available at [ https://demo.sk.ee/upload_cert/]( https://demo.sk.ee/upload_cert/).
