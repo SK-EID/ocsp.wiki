@@ -14,9 +14,7 @@ To help integration, SK offers OCSP service in demo environment. Similar to prod
 | http://demo.sk.ee/ocsp | TEST of NQ-SK 2016 | TEST of SK OCSP RESPONDER 2020 | OCSP signing certificate change planned on **08.08.2023**
 | http://demo.sk.ee/ocsp | TEST of KLASS3-SK 2016 | TEST of KLASS3-SK 2016 AIA OCSP RESPONDER YYYYMM | OCSP signing certificate changed since **03.07.2023**
 
-### Custom Certificate Upload
-PS! For testing certificate status changes using demo.sk.ee/ocsp, there is a special interface that enables uploading certificates with an option to set the status. The upload page is available at [ https://demo.sk.ee/upload_cert/]( https://demo.sk.ee/upload_cert/).
-<br><br>
+
 <br><br>
 ### Demo AIA OCSP service endpoints and corresponding signing certificates
 
@@ -29,6 +27,9 @@ PS! For testing certificate status changes using demo.sk.ee/ocsp, there is a spe
 | [http://aia.demo.sk.ee/esteid2015](http://aia.demo.sk.ee/) | TEST of ESTEID-SK 2015 | TEST of ESTEID-SK 2015 AIA OCSP RESPONDER <YYYYMM> | Status of certificates issued under test ESTEID-SK 2015 (demo Mobile-ID and previous generation Gemalto test Gemalto ID-cards) |
 | [http://aia.demo.sk.ee/klass3-2016](http://aia.demo.sk.ee/) | TEST of KLASS3-SK 2016 | TEST of KLASS3-SK 2016 AIA OCSP RESPONDER <YYYYMM> | Status of certificates issued under test KLASS3-SK 2016 (test eSeal, Auth and Crypto certificates)
 
+### Custom Certificate Upload
+PS! For testing certificate status changes using aia.demo.sk.ee/, there is a special interface that enables uploading certificates with an option to set the status. The upload page is available at [ https://demo.sk.ee/upload_cert/]( https://demo.sk.ee/upload_cert/).
+<br><br>
 
 [*] AIA/OCSP signing certificate is rotated every month, so the CN field will change monthly.
 
