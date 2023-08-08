@@ -9,9 +9,9 @@ To help integration, SK offers OCSP service in demo environment. Similar to prod
 | OCSP URL | CA Certificate Info (CN) | OCSP Signing Certificate | Notes
 | ----------- | ----------- | ----------- | ----------- |
 | http://demo.sk.ee/ocsp | TEST of ESTEID2018 | TEST of ESTEID-SK 2018 AIA OCSP RESPONDER YYYYMM | OCSP signing certificate changed since **05.04.2023** |
-| http://demo.sk.ee/ocsp | TEST of ESTEID-SK 2015 | TEST of SK OCSP RESPONDER 2020 | OCSP signing certificate change planned on **08.08.2023**
-| http://demo.sk.ee/ocsp | TEST of EID-SK 2016 | TEST of SK OCSP RESPONDER 2020 | OCSP signing certificate change planned on **08.08.2023**
-| http://demo.sk.ee/ocsp | TEST of NQ-SK 2016 | TEST of SK OCSP RESPONDER 2020 | OCSP signing certificate change planned on **08.08.2023**
+| http://demo.sk.ee/ocsp | TEST of ESTEID-SK 2015 | TEST of ESTEID-SK 2015 AIA OCSP RESPONDER YYYYMM | OCSP signing certificate changed since **08.08.2023**
+| http://demo.sk.ee/ocsp | TEST of EID-SK 2016 | TEST of EID-SK 2016 AIA OCSP RESPONDER YYYYMM | OCSP signing certificate changed since **08.08.2023**
+| http://demo.sk.ee/ocsp | TEST of NQ-SK 2016 | TEST of NQ-SK 2016 AIA OCSP RESPONDER YYYYMM | OCSP signing certificate changed since **08.08.2023**
 | http://demo.sk.ee/ocsp | TEST of KLASS3-SK 2016 | TEST of KLASS3-SK 2016 AIA OCSP RESPONDER YYYYMM | OCSP signing certificate changed since **03.07.2023**
 
 
