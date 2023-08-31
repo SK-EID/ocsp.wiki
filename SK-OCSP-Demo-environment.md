@@ -21,7 +21,7 @@ To help integration, SK offers OCSP service in demo environment. Similar to prod
 | AIA URL | CA Certificate Info (CN) | OCSP Signing Certificate | Notes
 | ----------- | ----------- | ----------- | ----------- |
 | http://aia.demo.sk.ee/ee-govca2018 | TEST of EE-GovCA2018 | DEMO of GOVCA2018 AIA OCSP RESPONDER 2018 <YYYYMM>  | Status of certificates issued under test root EE-GovCA2018 |
-| [http://aia.demo.sk.ee/esteid2018](http://aia.demo.sk.ee/) | TEST of ESTEID2018 | DEMO of ESTEID-SK 2018 AIA OCSP RESPONDER 2018<YYYYMM> [*]  | Status of certificates issued under test ESTEID-SK 2018 (test ID-cards) |
+| [http://aia.demo.sk.ee/esteid2018](http://aia.demo.sk.ee/) | TEST of ESTEID2018 | DEMO of ESTEID-SK 2018 AIA OCSP RESPONDER 2018  | Status of certificates issued under test ESTEID-SK 2018 (test ID-cards) |
 | [http://aia.demo.sk.ee/eid2016](http://aia.demo.sk.ee/) | TEST of EID-SK 2016 | DEMO of EID-SK 2016 AIA OCSP RESPONDER 2018 <YYYYMM> | Status of certificates issued under test EID-SK 2016 (demo Mobile-ID and demo Smart-ID)|
 | [http://aia.demo.sk.ee/nq2016](http://aia.demo.sk.ee/) | TEST of NQ-SK 2016 | DEMO of NQ-SK 2016 AIA OCSP RESPONDER 2018 <YYYYMM> | Status of certificates issued under test NQ-SK 2016 (demo non-qualified Smart-ID accounts)| 
 | [http://aia.demo.sk.ee/esteid2015](http://aia.demo.sk.ee/) | TEST of ESTEID-SK 2015 | DEMO of ESTEID-SK 2015 AIA OCSP RESPONDER 2018 <YYYYMM> | Status of certificates issued under test ESTEID-SK 2015 (demo Mobile-ID and previous generation Gemalto test Gemalto ID-cards) |
