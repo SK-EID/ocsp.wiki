@@ -25,5 +25,6 @@ To get the serial from the certificate, use
 `openssl x509 -in <certificate>.pem.crt -serial
 `
 And feed the serial to the OCSP request like that:
+
 `openssl ocsp -issuer TEST_of_ESTEID-SK_2015.pem.crt -serial 0x<certificate_serial> -url http://demo.sk.ee/ocsp -noverify
 `
