@@ -6,7 +6,7 @@ OCSP responder certificates are available at [https://c.sk.ee/sk_ocsp_responder_
 
 ## Examples
 ### Example: Getting the OCSP responder certificate: 
-` openssl ocsp -issuer TEST_of_ESTEID-SK_2015.pem.crt -cert <cartificate_file>.pem.crt -url http://demo.sk.ee/ocsp -noverify -resp_text
+` openssl ocsp -issuer TEST_of_ESTEID-SK_2015.pem.crt -cert <certificate>.pem.crt -url http://demo.sk.ee/ocsp -noverify -resp_text
 `
 
 ### Example: Validating OCSP response with OCSP responder certificate:
@@ -14,7 +14,7 @@ OCSP responder certificates are available at [https://c.sk.ee/sk_ocsp_responder_
 `
 
 ### Example: Validating OCSP response with CA certificate:
-`openssl ocsp -issuer TEST_of_ESTEID-SK_2015.pem.crt -cert <certificate_file>.pem.crt -url http://demo.sk.ee/ocsp -CAfile <ica_issuer_ca>.cer
+`openssl ocsp -issuer TEST_of_ESTEID-SK_2015.pem.crt -cert <certificate>.pem.crt -url http://demo.sk.ee/ocsp -CAfile <ica_issuer_ca>.cer
 `
 
 ### Example: No response validation
