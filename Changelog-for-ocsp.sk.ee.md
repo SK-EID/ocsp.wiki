@@ -6,6 +6,7 @@ Below you can find descriptions of all the changes and additions that have been 
 
 |Version	|Published	|Changelog|
 |:--------------|:--------------|:-----|
+|  | 07.11.2023 | Since 01.11.2023 long validity certificate SK OCSP RESPONDER 2011 not in use. Each OCSP response <br /> is signed with different OCSP responder certificate, issued by corresponding intermediate CA <br /> see more info: https://www.skidsolutions.eu/news/important-changes-in-validity-confirmation-service/  |
 |  | 15.02.2023 | Added support for nonce extension for ESTEID2015 |
 | 2.6.3  | 14.11.2018   | Memory usage improvements (OO-82, OO-13, OO-65) <br /> Logging improvements (OO-105)<br /> Support for RFC6960 (OO-61, OO-77, OO-51, OO-28, OO-104, OO-107, OO-108)<br /> Support for ESTEID2018 (OO-97)<br /> Signing algorithm selection from request  (OO-60, OO-52)<br /> Bug fixes (OO-45, OO-8)|
 |               | 14.04.2016	|The only supported HTTP protocol versions are 1.0 and 1.1|
