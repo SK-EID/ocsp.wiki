@@ -13,8 +13,8 @@ To help integration, SK offers OCSP service in demo environment. Similar to prod
 | http://demo.sk.ee/ocsp | TEST of EID-SK 2016 | TEST of EID-SK 2016 AIA OCSP RESPONDER YYYYMM | OCSP signing certificate changed since **08.08.2023**
 | http://demo.sk.ee/ocsp | TEST of NQ-SK 2016 | TEST of NQ-SK 2016 AIA OCSP RESPONDER YYYYMM | OCSP signing certificate changed since **08.08.2023**
 | http://demo.sk.ee/ocsp | TEST of KLASS3-SK 2016 | TEST of KLASS3-SK 2016 AIA OCSP RESPONDER YYYYMM | OCSP signing certificate changed since **03.07.2023**
-| http://demo.sk.ee/ocsp | TEST of SK TSA CA 2023E | TEST of SK TSA CA 2023E OCSP RESPONDER 2024XX | -
-| http://demo.sk.ee/ocsp | TEST of SK TSA CA 2023R | TEST of SK TSA CA 2023R OCSP RESPONDER 2024XX | -
+| http://demo.sk.ee/ocsp | TEST of SK TSA CA 2023E | TEST of SK TSA CA 2023E OCSP RESPONDER YYYYMM | -
+| http://demo.sk.ee/ocsp | TEST of SK TSA CA 2023R | TEST of SK TSA CA 2023R OCSP RESPONDER YYYYMM | -
 | http://demo.sk.ee/ocsp | TEST of SK ID Solutions ROOT G1E | TEST of ROOT G1E OCSP RESPONDER 23_2024 | -
 | http://demo.sk.ee/ocsp | TEST of SK ID Solutions ROOT G1R | TEST of ROOT G1R OCSP RESPONDER 23_2024 | -
 
