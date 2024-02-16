@@ -28,6 +28,6 @@ The validity confirmation service or OCSP service allows you to ask for real-tim
 | 2. | Certificate is active but expired |GOOD |
 | 3. | Certificate is revoked | REVOKED | 
 | 4. | Certificate is temporarily revoked (suspended) |REVOKED <br><br> revocation reason: certificateHold |
-| 5. | Certificate is not issued by the CA (unknown issuer) |REVOKED <br><br> revocation reason: certificateHold   |  
-| 6. | Certificate is not issued by the CA (known issuer) <br><br>Certificate is unknown to the CA, although it may have been issued by a CA that is known to OCSP | REVOKED <br><br> revocation reason: certificateHold |
+| 5. | Certificate is not issued by the CA (unknown issuer) |REVOKED <br> revocation reason: certificateHold <br> _MUST specify the revocationTime January 1, 1970_  |  
+| 6. | Certificate is not issued by the CA (known issuer) <br><br>Certificate is unknown to the CA, although it may have been issued by a CA that is known to OCSP |REVOKED <br> revocation reason: certificateHold <br> _MUST specify the revocationTime January 1, 1970_  |
 
