@@ -4,7 +4,7 @@ The following examples are using certificates issued by CA identified by TEST_of
 ## How do I download OCSP responder certificates for validation?
 OCSP responder certificates are available at [https://c.sk.ee/sk_ocsp_responder_certificates/sk_ocsp_responder_certificates.zip  ](https://c.sk.ee/sk_ocsp_responder_certificates/sk_ocsp_responder_certificates.zip  )
 
-**NB!** We do not recommended to trust directly the OCSP responder certificates, as they might change. Preferred way is to build up trust chain  on top of issuing CA itself.
+**NB!** We do not recommended to trust directly the OCSP responder certificates, as they might change. Preferred way is to build up trust chain  on top of the issuing CA itself.
 
 ### **Examples**
 
