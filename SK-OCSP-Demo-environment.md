@@ -17,6 +17,8 @@ To help integration, SK offers OCSP service in demo environment. Similar to prod
 | http://demo.sk.ee/ocsp | TEST of SK TSA CA 2023R | TEST of SK TSA CA 2023R OCSP RESPONDER YYYYMM | -
 | http://demo.sk.ee/ocsp | TEST of SK ID Solutions ROOT G1E | TEST of ROOT G1E OCSP RESPONDER 23_2024 | -
 | http://demo.sk.ee/ocsp | TEST of SK ID Solutions ROOT G1R | TEST of ROOT G1R OCSP RESPONDER 23_2024 | -
+| http://demo.sk.ee/ocsp | TEST of SK ID Solutions ORG 2021E | TEST of ORG 2021E OCSP RESPONDER YYYYMM | -
+| http://demo.sk.ee/ocsp | TEST of SK ID Solutions ORG 2021R | TEST of ORG 2021R OCSP RESPONDER YYYYMM | -
 
 
 <br><br>
