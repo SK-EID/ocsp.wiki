@@ -48,7 +48,6 @@ PS! For testing certificate status changes using aia.demo.sk.ee/, there is a spe
 ### Files used in the example requests
 [TEST_of_ESTEID-SK_2015.pem.crt](https://www.sk.ee/upload/files/TEST_of_ESTEID-SK_2015.pem.crt)
 
-[TEST_of_SK_OCSP_RESPONDER_2011.pem.cer](https://www.sk.ee/upload/files/TEST_of_SK_OCSP_RESPONDER_2011.pem.cer)
 
 OCSP example request with saving of the response ("-respout ocsp_response.dat" switch):
 ```
