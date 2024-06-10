@@ -51,7 +51,7 @@ PS! For testing certificate status changes using aia.demo.sk.ee/, there is a spe
 
 OCSP example request with saving of the response ("-respout ocsp_response.dat" switch):
 ```
-openssl ocsp -issuer TEST_of_ESTEID-SK_2015.pem.crt -serial 1 -url http://demo.sk.ee/ocsp -VAfile TEST_of_SK_OCSP_RESPONDER_2011.pem.cer -respout ocsp_response.dat
+openssl ocsp -issuer TEST_of_ESTEID-SK_2015.pem.crt -serial 1 -url http://demo.sk.ee/ocsp -noverify -respout ocsp_response.dat
 ```
 
 Serial number field needs a value, or instead of serial ("serial -1" switch), a certificate can be given as input ("-cert file.pem"):
