@@ -34,6 +34,8 @@ To help integration, SK offers OCSP service in demo environment. Similar to prod
 | [http://aia.demo.sk.ee/klass3-2016](http://aia.demo.sk.ee/) | TEST of KLASS3-SK 2016 | DEMO of KLASS3-SK 2016 SSL OCSP RESPONDER 2018 <YYYYMM> | Status of certificates issued under test KLASS3-SK 2016 (test eSeal, Auth and Crypto certificates)
 | [http://aia.demo.sk.ee/org2021e](http://aia.demo.sk.ee/org2021e) | TEST of SK ID Solutions ORG 2021E | DEMO of ORG 2021E AIA OCSP RESPONDER 2023 |
 | [http://aia.demo.sk.ee/org2021r](http://aia.demo.sk.ee/org2021r) | TEST of SK ID Solutions ORG 2021R| DEMO of ORG 2021R AIA OCSP RESPONDER 2023 |
+| [http://aia.demo.sk.ee/eidq2021e](http://aia.demo.sk.ee/eidq2021e) | DEMO of EID-Q 2021E AIA OCSP RESPONDER 2023 | TEST_EID-Q-2021E |
+| [http://aia.demo.sk.ee/eidq2021r](http://aia.demo.sk.ee/eidq2021r) | DEMO of EID-Q 2021R AIA OCSP RESPONDER 2023 | TEST_EID-Q-2021R |
 
 ### Custom Certificate Upload
 PS! For testing certificate status changes using aia.demo.sk.ee/, there is a special interface that enables uploading certificates with an option to set the status. The upload page is available at [ https://demo.sk.ee/upload_cert/]( https://demo.sk.ee/upload_cert/).
