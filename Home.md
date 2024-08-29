@@ -2,6 +2,8 @@
 
 The validity confirmation service or OCSP service allows you to ask for real-time status information on any certificate issued by SK (incl the ID-card, Smart-ID and Mobile-ID certificates). OCSP is a simple client-server service that follows the [RFC 6960 standard](https://datatracker.ietf.org/doc/html/rfc6960). Simply put, the OCSP client sends a request to the OCSP responder (server) about the validity of a certificate, to which the responder sends a response that contains information about the status of the given certificate (valid/not valid), and the timestamp for the confirmation. The response is digitally signed.
 
+SK OCSP service responds with the status of the certificate in the request based on the CA by which the certificate is issued. If the certificate in the request is issued by a CA unknown to the OCSP service, the response will be as item no 5 in the table **_OCSP Response Mapping_** below. 
+
 ## Information about SK OCSP service
 | | |
 | ----------- | ----------- |
