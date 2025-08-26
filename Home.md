@@ -15,7 +15,7 @@ SK OCSP service responds with the status of the certificate in the request based
 | Supported extensions | OCSP Nonce (1.3.6.1.5.5.7.48.1.2)|
 | Supported algorithm of the response | sha256WithRSAEncryption |
 | Limitations | CertID parameters are supported in the form of sha1 hash |
-| LIVE access to the service | IP limit or access certificate based |
+| LIVE access to the service | IP based access |
  
  
 
